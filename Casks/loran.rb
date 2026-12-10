@@ -1,9 +1,9 @@
 cask "loran" do
   arch arm: "aarch64", intel: "intel"
 
-  version "0.9.20"
-  sha256 arm:   "dd8bc2861120c2bb579a736bbda6d4b6f4113b0fcf87692d6ddd6e976a7ab004",
-         intel: "a6231b1833a0c044d96504590c939f413b674688c1b25528f802d2c15383498a"
+  version "0.9.21"
+  sha256 arm:   "3f7f32a73f38dec408dcb458b1756a3a421e2c7a49a5ca0b73a2337176c246fc",
+         intel: "c087abc201d13319c48e645669710bcac0c009360be0b6c8592af9b97024cadf"
 
   url "https://gitlab.com/jiiyoo17/loran-releases/-/raw/main/releases/v#{version}/loran-macosx-#{arch}-#{version}.dmg"
   name "Loran"
