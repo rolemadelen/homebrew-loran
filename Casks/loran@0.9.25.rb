@@ -1,11 +1,11 @@
-cask "loran@0.9.17" do
+cask "loran@0.9.25" do
   arch arm: "aarch64", intel: "intel"
 
-  version "0.9.17"
-  sha256 arm:   "7f0c1660d2241b5338b2a02dde7c09eeb899e9cf41acce15c81447fe8e5fd73f",
-         intel: "832d486033d5b0e89560d1814b7cd3a7d6d5facbff9a1bd291d8305dd937a18e"
+  version "0.9.25"
+  sha256 arm:   "088e6b271e2b4419c78ff48810a939ace46817894388b19f49bbf34665ef1dd3",
+         intel: "49e7bd6a818943e6bc8b3087c7e9a04e0d695d4850382c707d4ba526f891307a"
 
-  url "https://gitlab.com/jiiyoo17/loran-releases/-/raw/main/releases/v0.9.17/loran-macosx-#{arch}-#{version}.dmg"
+  url "https://gitlab.com/jiiyoo17/loran-releases/-/raw/main/releases/v0.9.25/loran-macosx-#{arch}-#{version}.dmg"
   name "Loran"
   desc "Markdown note-taking app"
   homepage "https://loran.day/"
